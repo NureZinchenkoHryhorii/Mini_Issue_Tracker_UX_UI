@@ -13,7 +13,7 @@ Future: SR-10 — автоматична категоризація, SR-11 — �
 GitHub:
 https://github.com/NureZinchenkoHryhorii/Mini_Issue_Tracker_UX_UI
 
-Figma:
+Figmo:
 https://www.figma.com/design/S1oyc2GzQYRCKYfuuWnVf6/Untitled--Copy-?node-id=0-1
 
 Video:
